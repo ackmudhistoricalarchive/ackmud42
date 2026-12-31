@@ -1,6 +1,5 @@
 #AREA
 Body Generator~
-Q 16
 K none~
 L {?? ??}~
 N 99
@@ -17,7 +16,7 @@ S Title not shown on area list.
 #22438
 @@lChamber Repop@@N~
 No description~
-24584 11
+24584 0
 D0
 ~
 ~
@@ -46,7 +45,7 @@ S
 #22437
 @@lChamber Repop@@N~
 No description~
-24584 11
+24584 0
 D0
 ~
 ~
@@ -75,17 +74,17 @@ S
 #22436
 New room~
 No description~
-4 11
+4 0
 S
 #22435
 New room~
 No description~
-4 11
+4 0
 S
 #22434
 @@lChamber Repop@@N~
 No description~
-24588 11
+24588 0
 D0
 ~
 ~
@@ -114,7 +113,7 @@ S
 #22433
 @@lChamber Repop@@N~
 No description~
-24584 11
+24584 0
 D0
 ~
 ~
@@ -143,7 +142,7 @@ S
 #22432
 @@lChamber Repop@@N~
 No description~
-24584 11
+24584 0
 D0
 ~
 ~
@@ -164,9 +163,9 @@ S
 #22431
 @@GGOLF COURSE GENERAL REPOP@@N~
 @@eThe rooms 22341-22499 are in use! (it doesnt much look like it, but they
-are)@@N
-~
-24584 11
+are)@@N
+~
+24584 0
 D0
 ~
 ~
